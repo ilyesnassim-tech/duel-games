@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/duel-games/static/css/main.63f016ea.css",
+    "main.js": "/duel-games/static/js/main.211af0be.js",
+    "index.html": "/duel-games/index.html",
+    "main.63f016ea.css.map": "/duel-games/static/css/main.63f016ea.css.map",
+    "main.211af0be.js.map": "/duel-games/static/js/main.211af0be.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.63f016ea.css",
+    "static/js/main.211af0be.js"
+  ]
+}
